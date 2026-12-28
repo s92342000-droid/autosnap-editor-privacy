@@ -55,4 +55,4 @@ If this policy changes, the updated version will be posted with a new date.
 
 ## Contact
 
-Support Contact: Available via our Gumroad product support page: https://3286365506960.gumroad.com/l/mtemdv
+Support Contact: Available via our Gumroad product support page: https://birchkit.gumroad.com/l/mtemdv
